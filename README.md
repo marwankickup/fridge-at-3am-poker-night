@@ -13,7 +13,7 @@ carton on lookout, flashlight pointed straight at whoever just opened the
 door.
 
 `main.ts` (Node standard library only) validates the bundled `entry.png`
-(PNG signature, at most 1 MiB) and writes it to `entry.png` in
+(complete PNG, at most 1 MiB, at most 1024x1024) and writes it to `entry.png` in
 `MAKEFUN_OUTPUT_DIR` (or `/output` when that environment variable is not set).
 
 Run it with:
